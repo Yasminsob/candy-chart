@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Candy Price vs. Popularity</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>Does paying more get you better candy?</h1>
+    <p>Each dot is one candy. Hover over a dot to see its name.</p>
+
+    <div class="buttons">
+      <button>All</button>
+      <button>Chocolate</button>
+      <button>Fruity</button>
+      <button>Other</button>
+    </div>
+
+    <div class="chart-box">
+      <canvas id="myChart"></canvas>
+    </div>
+
+    <p>Data: FiveThirtyEight Candy Power Ranking</p>
+  </body>
+</html>
